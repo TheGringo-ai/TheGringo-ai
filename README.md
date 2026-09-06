@@ -43,7 +43,16 @@ company: FastAPI · Next.js · Firebase/Firestore · GCP · Cloud Run GPU
 workers · and a healthy distrust of anything that hasn't been verified
 in production.
 
-The code here is mostly private — these are commercial products. The
-proof is in the links above.
+## Why most of this is private
+
+These are commercial products with real users, so the product repos stay
+closed. Two things are open instead:
+
+- **[agent-guardrails](https://github.com/TheGringo-ai/agent-guardrails)** — MIT.
+  A `PreToolUse` hook that blocks an AI coding agent's dangerous tool calls
+  *before* they run, instead of hoping it remembers the rule. Includes the rules
+  format, shadow mode, and the postmortem from getting it wrong the first time.
+- **The contribution graph below** — the daily record. This is what building and
+  operating four production products, alone, actually looks like.
 
 **Home base:** [thegringo.ai](https://thegringo.ai)
