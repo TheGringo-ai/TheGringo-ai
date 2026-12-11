@@ -2,12 +2,13 @@
 
 **Blue-collar AI. Built in the trenches, shipped to production.**
 
-I spent over a decade keeping production lines alive — wrenches, paper
+I spent almost a decade keeping production lines alive — wrenches, paper
 logs, 2am breakdowns, software that was clearly built by people who never
 set foot on a plant floor. Now I build the tools I wish I'd had, with an
 AI team working alongside one stubborn maintenance guy.
 
-Everything below is live, in production, run by one founder.
+Everything below is built and live online, run by one founder. ChatterFix's
+first plant pilot is next.
 
 ---
 
@@ -31,8 +32,7 @@ the stickiest.
 
 ### 🏭 LineSmart — training for the production floor
 Line-side training built for manufacturing — skills matrices and learning
-paths for the people who actually run the machines. In production with
-real crews.
+paths for the people who actually run the machines.
 
 ---
 
@@ -45,14 +45,13 @@ in production.
 
 ## Why most of this is private
 
-These are commercial products with real users, so the product repos stay
-closed. Two things are open instead:
+These are commercial products, so the product repos stay closed. Two things are open instead:
 
 - **[agent-guardrails](https://github.com/TheGringo-ai/agent-guardrails)** — MIT.
   A `PreToolUse` hook that blocks an AI coding agent's dangerous tool calls
   *before* they run, instead of hoping it remembers the rule. Includes the rules
   format, shadow mode, and the postmortem from getting it wrong the first time.
 - **The contribution graph below** — the daily record. This is what building and
-  operating four production products, alone, actually looks like.
+  operating four live products, alone, actually looks like.
 
 **Home base:** [thegringo.ai](https://thegringo.ai)
